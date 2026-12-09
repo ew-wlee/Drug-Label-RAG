@@ -1,11 +1,11 @@
-# 大文件 / 可再生产物，不进 Git
+# Large files and reproducible artifacts excluded from Git
 runs/*/index/
 runs/*/*.sqlite
 runs/*/*.f32
 data/openfda/*.zip
 FDARxBench/
 
-# 本地环境 / 缓存
+# Local environments and caches
 .venv/
 .cache/
 __pycache__/

@@ -1,20 +1,20 @@
-# FDA 标签问答盲评样本
+# FDA Drug Label QA: Blind Evaluation Sample
 
-评分方法见同目录说明。
+See [the evaluation instructions](README.md) for the scoring criteria.
 
-## 题目 1
+## Question 1
 
 What is the QTc interval cutoff for commencing CYCLOSERINE therapy in pregnant females?
 
-**参考答案**
+**Reference answer**
 
 Information not found!
 
-### 回答 1-1
+### Answer 1-1
 
 Information not found!
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Fingolimod**
 
@@ -38,20 +38,20 @@ of CNS toxicity. Carcinogenesis, Mutagenicity, and Impairment of Fertility Studi
 
 </details>
 
-评分 1-1 / ___ / ___ / ___ / ___ / ___
+Score 1-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 1-2
+### Answer 1-2
 
 The QTc interval cutoff for commencing CYCLOSERINE therapy in pregnant females is 450 ms, as indicated by the label excerpt [1].
 
 
-评分 1-2 / ___ / ___ / ___ / ___ / ___
+Score 1-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 1-3
+### Answer 1-3
 
 Information not found!
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Fingolimod**
 
@@ -75,21 +75,21 @@ adjusted downward on the basis of their calculated creatinine clearance, and 3% 
 
 </details>
 
-评分 1-3 / ___ / ___ / ___ / ___ / ___
+Score 1-3 / ___ / ___ / ___ / ___ / ___
 
-## 题目 2
+## Question 2
 
 Why is LOPID therapy contraindicated when a patient is also prescribed repaglinide?
 
-**参考答案**
+**Reference answer**
 
 Co-administration of LOPID with repaglinide significantly increases the risk of severe hypoglycemia due to elevated repaglinide plasma concentrations, which can occur in patients with abnormal liver function as indicated by LOPID's liver-related side effects.
 
-### 回答 2-1
+### Answer 2-1
 
 Lopid therapy is contraindicated when a patient is also prescribed repaglinide because gemfibrozil (the active component of Lopid) inhibits the OATP1B1 transporter, which increases the plasma concentration of repaglinide and prolongs its hypoglycemic effects, thereby raising the risk for severe hypoglycemia. This contraindication is explicitly stated in excerpts [C1], [C2], [C4], and [C5].
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Lopid**
 
@@ -113,13 +113,13 @@ In healthy volunteers, coadministration with gemfibrozil increased the plasma co
 
 </details>
 
-评分 2-1 / ___ / ___ / ___ / ___ / ___
+Score 2-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 2-2
+### Answer 2-2
 
 Information not found!
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Lopid**
 
@@ -143,35 +143,35 @@ Other Antiplatelet Agents Coadministration of antiplatelet agents increase the r
 
 </details>
 
-评分 2-2 / ___ / ___ / ___ / ___ / ___
+Score 2-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 2-3
+### Answer 2-3
 
 Information not found!
 
 
-评分 2-3 / ___ / ___ / ___ / ___ / ___
+Score 2-3 / ___ / ___ / ___ / ___ / ___
 
-## 题目 3
+## Question 3
 
 In patients with severe hepatic impairment undergoing treatment with Vocabria, what is the advised monitoring interval for D-dimer levels?
 
-**参考答案**
+**Reference answer**
 
 Information not found!
 
-### 回答 3-1
+### Answer 3-1
 
 Information not found!
 
 
-评分 3-1 / ___ / ___ / ___ / ___ / ___
+Score 3-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 3-2
+### Answer 3-2
 
 Information not found!
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Vocabria**
 
@@ -195,13 +195,13 @@ Hepatotoxicity Inform patients that hepatotoxicity has been reported with cabote
 
 </details>
 
-评分 3-2 / ___ / ___ / ___ / ___ / ___
+Score 3-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 3-3
+### Answer 3-3
 
 Information not found!
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Vocabria**
 
@@ -225,21 +225,21 @@ in patients with severe renal impairment (clearance below 30 mL/min) . Patients 
 
 </details>
 
-评分 3-3 / ___ / ___ / ___ / ___ / ___
+Score 3-3 / ___ / ___ / ___ / ___ / ___
 
-## 题目 4
+## Question 4
 
 What routes of administration are approved for NYMALIZE?
 
-**参考答案**
+**Reference answer**
 
 NYMALIZE should be administered enterally, such as orally, via nasogastric tube, or gastric tube route.
 
-### 回答 4-1
+### Answer 4-1
 
 The approved route of administration for NYMALIZE is enterally, specifically via oral or nasogastric/gastric tube routes. Intravenous or other parenteral routes are not approved.
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Nymalize**
 
@@ -263,13 +263,13 @@ Safety and effectiveness in pediatric patients have not been established. 8.5 Ge
 
 </details>
 
-评分 4-1 / ___ / ___ / ___ / ___ / ___
+Score 4-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 4-2
+### Answer 4-2
 
 The approved routes of administration for NYMALIZE are enterally, specifically oral, nasogastric tube, or gastric tube route. Intravenous or other parenteral routes are not approved.
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Nymalize**
 
@@ -293,32 +293,32 @@ The approved routes of administration for NYMALIZE are enterally, specifically o
 
 </details>
 
-评分 4-2 / ___ / ___ / ___ / ___ / ___
+Score 4-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 4-3
+### Answer 4-3
 
 NYMALIZE is approved for intravenous (IV) administration only. It is a concentrated solution intended for infusion, not for subcutaneous or other routes.
 
 Information not found!
 
 
-评分 4-3 / ___ / ___ / ___ / ___ / ___
+Score 4-3 / ___ / ___ / ___ / ___ / ___
 
-## 题目 5
+## Question 5
 
 Why should Pindolol be used cautiously in patients with bronchospastic diseases who may also have thyrotoxicosis?
 
-**参考答案**
+**Reference answer**
 
 Pindolol can block bronchodilation in bronchospastic patients and may mask tachycardia in thyrotoxicosis, complicating management and increasing the risk of a thyroid crisis if beta-blockade is abruptly withdrawn.
 
-### 回答 5-1
+### Answer 5-1
 
 Pindolol should be used cautiously in patients with bronchospastic diseases who may also have thyrotoxicosis because beta-blocking agents can mask the clinical signs of hyperthyroidism, such as tachycardia, and abrupt withdrawal of beta-blockade might precipitate a thyroid crisis. Additionally, pindolol blocks beta2 receptors, which are responsible for bronchodilation; therefore, it may block bronchodilation produced by endogenous or exogenous catecholamine stimulation in these patients.
 
 [C1] [C5]
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Pindolol**
 
@@ -342,20 +342,20 @@ Pindolol should be administered with caution since it may block bronchodilation 
 
 </details>
 
-评分 5-1 / ___ / ___ / ___ / ___ / ___
+Score 5-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 5-2
+### Answer 5-2
 
 Pindolol is a non-selective beta-blocker that blocks both $\beta_1$ and $\beta_2$ adrenergic receptors. In patients with bronchospastic diseases (such as asthma or COPD), blocking $\beta_2$ receptors can lead to bronchoconstriction, which may worsen their condition. Additionally, in patients with thyrotoxicosis, beta-blockade can mask the tachycardia and tremors associated with hyperthyroidism while potentially exacerbating symptoms like anxiety or palpitations if not carefully managed. Therefore, it should be used cautiously due to these risks.
 
 
-评分 5-2 / ___ / ___ / ___ / ___ / ___
+Score 5-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 5-3
+### Answer 5-3
 
 Pindolol should be used cautiously in patients with bronchospastic diseases and thyrotoxicosis because it blocks beta-adrenergic receptors, which can prevent the appearance of premonitory signs (such as tachycardia) of acute hypoglycemia and reduce insulin release. Furthermore, abrupt withdrawal or discontinuation of beta-blockade may precipitate a thyroid crisis in patients with thyrotoxicosis. Additionally, pindolol may block bronchodilation produced by endogenous or exogenous catecholamine stimulation, which is relevant for patients with bronchospastic diseases.
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · Pindolol**
 
@@ -379,25 +379,25 @@ especially those with evidence of coronary artery insufficiency, should be warne
 
 </details>
 
-评分 5-3 / ___ / ___ / ___ / ___ / ___
+Score 5-3 / ___ / ___ / ___ / ___ / ___
 
-## 题目 6
+## Question 6
 
 Who should not take RYBELSUS?
 
-**参考答案**
+**Reference answer**
 
 - Personal or family history of MTC or in patients with MEN 2 syndrome type 2 .
 - Prior serious hypersensitivity reaction to semaglutide or any of the excipients in RYBELSUS .
 
-### 回答 6-1
+### Answer 6-1
 
 People who should not take RYBELSUS include those with:
 - Multiple Endocrine Neoplasia syndrome type 2 (MEN 2)
 - A history of medullary thyroid carcinoma (MTC)
 - A serious allergic reaction to semaglutide or any ingredients in the medication
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · RYBELSUS**
 
@@ -421,15 +421,15 @@ go away. - serious allergic reactions. Stop using RYBELSUS and get medical help 
 
 </details>
 
-评分 6-1 / ___ / ___ / ___ / ___ / ___
+Score 6-1 / ___ / ___ / ___ / ___ / ___
 
-### 回答 6-2
+### Answer 6-2
 
 Patients who should not take RYBELSUS include those with:
 - Severe gastroparesis (RYBELSUS is not recommended in these patients) [C5]
 - A history of medullary thyroid carcinoma or other types of thyroid cancer [C4]
 
-<details><summary>打开该回答的实际检索证据</summary>
+<details><summary>View the actual retrieved evidence for this answer</summary>
 
 **C1 · RYBELSUS**
 
@@ -453,11 +453,11 @@ tablets, for oral use Read this Medication Guide before you start using RYBELSUS
 
 </details>
 
-评分 6-2 / ___ / ___ / ___ / ___ / ___
+Score 6-2 / ___ / ___ / ___ / ___ / ___
 
-### 回答 6-3
+### Answer 6-3
 
 People with a history of severe allergic reactions to baclofen or gabapentin, those who are pregnant or breastfeeding, and individuals with a known hypersensitivity to the active ingredients (baclofen or gabapentin) should not take RYBELSUS. Additionally, patients with severe liver disease may require dose adjustments due to potential accumulation of the drug.
 
 
-评分 6-3 / ___ / ___ / ___ / ___ / ___
+Score 6-3 / ___ / ___ / ___ / ___ / ___

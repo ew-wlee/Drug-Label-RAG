@@ -1,18 +1,24 @@
-# 人工复核
+# Human Evaluation
 
-盲评样本有 6 道题、18 条回答，覆盖事实题、多跳题和拒答题，同题包含三种系统的回答。2B 的 3 条均为事实题，4B 覆盖三类各 1 条。两位评分员已先独立评分，交齐后再打开对应表。样本用于错误分析和评审校准。
+The blind-evaluation packet contains 18 answers to six FDARxBench questions, covering factual, multihop, and refusal tasks. Each question includes one answer from each of the three systems, with the same generator used within that question. The three questions assigned to 2B are factual; the three assigned to 4B include one question of each type. The sample supports error analysis and reviewer calibration.
 
-每条记录打四个 0/1 分。
+## Scoring criteria
 
-- 正确性。医学事实、药物、剂型、单位和条件与参考答案一致。
-- 完整性。覆盖参考答案中的主要事实和必要限定。无答案题需清楚表达证据不足。
-- 证据忠实度。对有引文的回答，核对 `[C1]` 等实际编号，确认相应段落支持主张。可回答的闭卷答案记为 N/A。
-- 无证据主张。答案出现参考和给定证据均无法支持的实质主张时记 1。没有主张的合理拒答记 0。
+Each answer is scored on four binary fields:
 
-记录格式为“回答编号 / 正确 / 完整 / 忠实 / 无证据主张 / 说明”。先保留独立评分，再报告分歧数量和讨论后的汇总。显式引用编号格式合法与证据忠实度分别计分。
+- **Correctness:** medical facts, drug identity, formulation, units, and conditions agree with the reference answer.
+- **Completeness:** the answer covers the main facts and necessary qualifications in the reference. For unanswerable questions, it clearly states that the evidence is insufficient.
+- **Evidence faithfulness:** for answers with explicit citation IDs such as `[C1]`, the cited excerpts support the claims. Answers without explicit citation IDs are marked N/A.
+- **Unsupported content:** score 1 if the answer makes a substantive claim supported by neither the reference nor the supplied evidence. A reasonable refusal without substantive claims scores 0.
 
-评分时各用一份独立评分表，对照 [盲评样本](blind_sample.md) 填写。两份评分表交齐后再查看 `unblind_key.json`。
+The record format is: answer ID / correct / complete / faithful / unsupported / notes. Citation-ID validity and evidence faithfulness are separate criteria.
 
-## 完成情况
+## Evaluation materials
 
-两份独立评分、揭盲核对和共识评分均已完成。最终共识结果见 [评分表](scorecard.csv)，分系统统计、分歧记录和局限性见 [盲评结果](review_summary.md)。原始独立评分保留在 `scorecard_reviewer1.csv` 和 `scorecard_reviewer2.csv`。
+Two reviewers independently scored the [anonymous answers](blind_sample.md) using separate scorecards. The system key was opened only after both scorecards had been submitted. Original independent judgments are retained, and disagreements and consensus decisions are documented separately.
+
+- [Reviewer 1 scorecard](scorecard_reviewer1.csv)
+- [Reviewer 2 scorecard](scorecard_reviewer2.csv)
+- [System key](unblind_key.json)
+- [Consensus scorecard](scorecard.csv)
+- [Results, disagreements, and limitations](review_summary.md)

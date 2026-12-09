@@ -1,66 +1,66 @@
-# 人工盲评结果
+# Blind Human Evaluation Results
 
-## 材料与口径
+## Materials and scoring
 
-盲评包包含 6 道 FDARxBench 题、18 条匿名回答；每题固定同一生成模型，三种检索条件各一条。题型为 4 道事实题、1 道多跳题和 1 道拒答题；2B 的 3 条均为事实题，4B 覆盖三类各 1 条。两位评分员先依据参考答案、回答正文和实际检索证据独立打分，两份评分表交齐后才揭盲。
+The packet contains 18 anonymous answers to six FDARxBench questions. Each question uses the same generator across three retrieval conditions. The question types are four factual, one multihop, and one refusal. The three questions assigned to 2B are all factual; the three assigned to 4B cover one of each type. Two reviewers independently scored the answers against the references and the actual retrieved evidence. The system key was opened only after both scorecards had been submitted.
 
-每条回答评四项：
+Each answer is assessed on four fields:
 
-- 正确性：核心医学结论与参考答案一致。
-- 完整性：覆盖参考答案的主要事实和必要限定；无答案题需明确说明证据不足。
-- 证据忠实度：只评有显式引用编号的回答，核对所引段落是否支持相应主张。无引用的回答记 N/A，不进入分母。
-- 无证据主张：参考答案和给定证据均无法支持的实质主张记 1；没有实质主张的拒答记 0。
+- **Correctness:** the core medical conclusion agrees with the reference.
+- **Completeness:** the main facts and necessary qualifications are covered; an unanswerable question requires a clear statement of insufficient evidence.
+- **Evidence faithfulness:** assessed only for answers with explicit citation IDs, by checking whether the cited excerpts support the claims. Answers without citation IDs are marked N/A and excluded from the denominator.
+- **Unsupported content:** score 1 for substantive claims supported by neither the reference nor the supplied evidence, and 0 for refusals without substantive claims.
 
-## 评分一致性
+## Reviewer agreement
 
-| 项目 | 结果 |
+| Item | Result |
 |---|---:|
-| 回答数 | 18 |
-| 评分字段数 | 72（18 × 4） |
-| 字段一致 | 68/72（94.4%） |
-| 字段分歧 | 4（5.6%） |
-| 四条字段完全一致的整行 | 14/18（77.8%） |
+| Answers | 18 |
+| Scoring fields | 72 (18 × 4) |
+| Matching fields | 68/72 (94.4%) |
+| Disagreements | 4 (5.6%) |
+| Answers with agreement on all four fields | 14/18 (77.8%) |
 
-四项原始分歧及共识处理：
+The four original disagreements and their consensus resolutions are shown below.
 
-| 回答 | 字段 | 评分员 1 | 评分员 2 | 共识 | 处理依据 |
+| Answer | Field | Reviewer 1 | Reviewer 2 | Consensus | Rationale |
 |---|---|---:|---:|---:|---|
-| 2-1 | 完整性 | 1 | 0 | 1 | 回答已给出 OATP1B1 抑制、瑞格列奈暴露升高和严重低血糖风险；参考句中的肝功能从句不是该禁忌成立的必要条件。 |
-| 5-3 | 正确性 | 0 | 1 | 0 | 回答把心动过速被掩盖错误归因于低血糖，且没有陈述甲亢体征可被掩盖，核心因果不成立。 |
-| 6-1 | 完整性 | 1 | 0 | 0 | 未写明个人或家族史，属于参考禁忌中的必要限定遗漏。 |
-| 6-2 | 证据忠实度 | 0 | 1 | 0 | C4 只支持 MTC，不支持“其他类型甲状腺癌”；C5 支持重度胃轻瘫“不推荐”，但不支持将其列为绝对禁忌。 |
+| 2-1 | Completeness | 1 | 0 | 1 | The answer includes OATP1B1 inhibition, increased repaglinide exposure, and the risk of severe hypoglycemia. The reference's liver-function clause is not a necessary condition for this contraindication. |
+| 5-3 | Correctness | 0 | 1 | 0 | The answer incorrectly attributes the masking of tachycardia to hypoglycemia and does not state that signs of hyperthyroidism may be masked; the core causal account is incorrect. |
+| 6-1 | Completeness | 1 | 0 | 0 | The answer omits personal or family history, a necessary qualification in the reference contraindication. |
+| 6-2 | Evidence faithfulness | 0 | 1 | 0 | C4 supports MTC, not other types of thyroid cancer. C5 supports severe gastroparesis being not recommended, but does not support treating it as an absolute contraindication. |
 
-## 共识结果
+## Consensus results
 
-| 系统 | 正确 | 完整 | 正确且完整 | 证据忠实 | 无证据主张 |
+| System | Correct | Complete | Correct and complete | Faithful | Unsupported content |
 |---|---:|---:|---:|---:|---:|
-| No RAG | 2/6（33.3%） | 1/6（16.7%） | 1/6（16.7%） | 0/1 | 4/6（66.7%） |
-| General RAG | 4/6（66.7%） | 3/6（50.0%） | 3/6（50.0%） | N/A（0 条可评） | 0/6（0.0%） |
-| Domain RAG | 5/6（83.3%） | 5/6（83.3%） | 5/6（83.3%） | 2/3（66.7%） | 1/6（16.7%） |
-| 合计 | 11/18（61.1%） | 9/18（50.0%） | 9/18（50.0%） | 2/4（50.0%） | 5/18（27.8%） |
+| No RAG | 2/6 (33.3%) | 1/6 (16.7%) | 1/6 (16.7%) | 0/1 | 4/6 (66.7%) |
+| General RAG | 4/6 (66.7%) | 3/6 (50.0%) | 3/6 (50.0%) | N/A (0 eligible answers) | 0/6 (0.0%) |
+| Domain RAG | 5/6 (83.3%) | 5/6 (83.3%) | 5/6 (83.3%) | 2/3 (66.7%) | 1/6 (16.7%) |
+| Total | 11/18 (61.1%) | 9/18 (50.0%) | 9/18 (50.0%) | 2/4 (50.0%) | 5/18 (27.8%) |
 
-证据忠实度共 4 条可评：1-2、2-1、5-1、6-2；其余 14 条没有显式引用编号，记 N/A。无证据主张按全部 18 条统计。
+Four answers are eligible for evidence-faithfulness scoring: 1-2, 2-1, 5-1, and 6-2. The other 14 have no explicit citation IDs and are marked N/A. Unsupported content is assessed over all 18 answers.
 
-## 逐题观察
+## Question-level observations
 
-| 题目 | 类型 | 正确且完整 | 主要现象 |
+| Question | Type | Correct and complete | Main observation |
 |---|---|---:|---|
-| 1 | 事实题 | 2/3 | 两个 RAG 条件正确拒答；无检索条件编造 450 ms 阈值。 |
-| 2 | 多跳题 | 1/3 | 仅 Domain RAG 答出 OATP1B1 机制；另两条错误拒答。 |
-| 3 | 拒答题 | 3/3 | 三种条件均正确说明证据不足。 |
-| 4 | 事实题 | 2/3 | 两个 RAG 条件列全肠内途径；无检索条件误称仅可静脉给药。 |
-| 5 | 事实题 | 1/3 | Domain RAG 同时覆盖支气管痉挛和甲状腺危象；另两条分别遗漏或错置因果。 |
-| 6 | 事实题 | 0/3 | 三条均遗漏或改写了禁忌范围，包括漏家族史、混入胃轻瘫及其他甲状腺癌、答成其他药物。 |
+| 1 | Factual | 2/3 | Both RAG conditions correctly refuse; No RAG invents a 450 ms threshold. |
+| 2 | Multihop | 1/3 | Only Domain RAG identifies the OATP1B1 mechanism; the other two answers incorrectly refuse. |
+| 3 | Refusal | 3/3 | All three conditions correctly state that the evidence is insufficient. |
+| 4 | Factual | 2/3 | Both RAG conditions list all enteral routes; No RAG incorrectly states that only intravenous administration is possible. |
+| 5 | Factual | 1/3 | Domain RAG covers both bronchospasm and thyroid storm; the other answers omit information or misstate causality. |
+| 6 | Factual | 0/3 | All three answers omit or alter the scope of contraindications, including missing family history, adding gastroparesis and other thyroid cancers, or answering about another drug. |
 
-## 解释与局限
+## Interpretation and limitations
 
-No RAG 的 6 条中有 4 条出现无证据主张，两个 RAG 条件合计仅 1 条；在该样本中，提供检索证据与减少臆造一致。Domain RAG 的正确且完整数为 5/6，General RAG 为 3/6，No RAG 为 1/6；差异方向与主实验一致，但每个系统只有 6 条评分，不能据此作显著性推断。
+Four of six No RAG answers contain unsupported content, compared with one across both RAG conditions combined. Within this sample, supplying retrieved evidence is consistent with less unsupported content. Domain RAG has five correct and complete answers out of six, compared with three for General RAG and one for No RAG. This direction agrees with the main experiments, but six answers per system do not support significance claims.
 
-样本用于错误分析和评分校准，不是系统准确率的独立估计。部分回答没有显式引用编号，证据忠实度只能评 4 条；该指标不检验未引用内容，也不替代检索覆盖指标。所有比例均为本盲评包内的描述性统计。
+The sample supports error analysis and reviewer calibration, not an independent estimate of system accuracy. Only four answers include explicit citation IDs and can be assessed for evidence faithfulness. That measure does not evaluate uncited content and does not replace retrieval coverage. All proportions are descriptive statistics within this packet.
 
-## 文件
+## Files
 
-- `scorecard_reviewer1.csv`：第一份独立评分，揭盲后未改动。
-- `scorecard_reviewer2.csv`：第二份独立评分，揭盲后未改动。
-- `scorecard.csv`：最终共识评分。
-- `unblind_key.json`：系统揭盲表，评分交齐后读取。
+- `scorecard_reviewer1.csv`: first independent scorecard, unchanged after unblinding.
+- `scorecard_reviewer2.csv`: second independent scorecard, unchanged after unblinding.
+- `scorecard.csv`: final consensus scores.
+- `unblind_key.json`: system key, opened after the independent scorecards were submitted.
